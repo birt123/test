@@ -1,0 +1,5 @@
+{
+  "name": "Library Buddy - ระบบยืมคืนหนังสือ",
+  "description": "A modern web application for school library management using React, Tailwind CSS, and Google Sheets backend.",
+  "requestFramePermissions": []
+}
